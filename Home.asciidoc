@@ -1,2 +1,3 @@
-A finalidade deste projeto é permitir a extração de saldos de empenhos e restos a pagar de contratos selecionados, sendo utilizada tabela no formato CSV gerada pelo sistema Tesouro Gerencial.
+A finalidade deste projeto é permitir a extração de saldos de empenhos e restos a pagar de contratos selecionados, sendo utilizada tabela no formato CSV do Tesouro Gerencial como base de dados.
+
 
